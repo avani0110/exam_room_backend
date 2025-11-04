@@ -1,0 +1,1319 @@
+{
+  "meta": {
+    "examName": "Mid-sem exams",
+    "examDate": "2025-10-30",
+    "generatedAt": "2025-11-03T08:13:20.275Z"
+  },
+  "rooms": [
+    {
+      "room": "Room 101",
+      "capacity": 14,
+      "students": [
+        {
+          "roll": "CE001",
+          "name": "Vivaan Gupta",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS101",
+          "name": "Sai Sharma",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME037",
+          "name": "Nikhil Sharma",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT168",
+          "name": "Arjun Pillai",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC032",
+          "name": "Aarav Shetty",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE012",
+          "name": "Meera Joshi",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE039",
+          "name": "Rohan Bhat",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS054",
+          "name": "Ishaan Menon",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME029",
+          "name": "Diya Kumar",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT097",
+          "name": "Vivaan Verma",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC121",
+          "name": "Sneha Ghosh",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE047",
+          "name": "Meera Iyer",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE079",
+          "name": "Rohan Singh",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS198",
+          "name": "Aadhya Menon",
+          "branch": "CSE"
+        }
+      ]
+    },
+    {
+      "room": "Room 102",
+      "capacity": 15,
+      "students": [
+        {
+          "roll": "ME176",
+          "name": "Priya Kumar",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT074",
+          "name": "Meera Pandey",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC006",
+          "name": "Krishna Shetty",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE018",
+          "name": "Krishna Kumar",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE156",
+          "name": "Arjun Singh",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS107",
+          "name": "Ishaan Joshi",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME003",
+          "name": "Diya Ghosh",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT158",
+          "name": "Ananya Pandey",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC155",
+          "name": "Isha Verma",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE128",
+          "name": "Priya Mishra",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE069",
+          "name": "Arjun Nair",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS005",
+          "name": "Ananya Rao",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME083",
+          "name": "Aadhya Chatterjee",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT071",
+          "name": "Riya Iyer",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC112",
+          "name": "Karthik Das",
+          "branch": "ECE"
+        }
+      ]
+    },
+    {
+      "room": "Room 103",
+      "capacity": 15,
+      "students": [
+        {
+          "roll": "EE084",
+          "name": "Priya Pandey",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE115",
+          "name": "Saanvi Bhat",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS096",
+          "name": "Diya Mishra",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME057",
+          "name": "Aarav Pillai",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT142",
+          "name": "Arjun Singh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC106",
+          "name": "Diya Joshi",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE104",
+          "name": "Nikhil Patel",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE179",
+          "name": "Isha Ghosh",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS080",
+          "name": "Sneha Rao",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME078",
+          "name": "Saanvi Joshi",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT090",
+          "name": "Aadhya Gupta",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC105",
+          "name": "Aditya Rao",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE135",
+          "name": "Krishna Sharma",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE015",
+          "name": "Ananya Shetty",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS070",
+          "name": "Diya Ghosh",
+          "branch": "CSE"
+        }
+      ]
+    },
+    {
+      "room": "Room 104",
+      "capacity": 15,
+      "students": [
+        {
+          "roll": "ME177",
+          "name": "Riya Singh",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT184",
+          "name": "Navya Iyer",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC150",
+          "name": "Sai Patel",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE200",
+          "name": "Krishna Chatterjee",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE081",
+          "name": "Meera Mishra",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS064",
+          "name": "Vivaan Joshi",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME045",
+          "name": "Saanvi Sharma",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT007",
+          "name": "Aditya Patel",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC034",
+          "name": "Ishaan Ghosh",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE050",
+          "name": "Krishna Ghosh",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE190",
+          "name": "Priya Bhat",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS049",
+          "name": "Ananya Das",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME100",
+          "name": "Sneha Kumar",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT052",
+          "name": "Rohan Bhat",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC088",
+          "name": "Navya Menon",
+          "branch": "ECE"
+        }
+      ]
+    },
+    {
+      "room": "Room 105",
+      "capacity": 14,
+      "students": [
+        {
+          "roll": "EE009",
+          "name": "Ishaan Menon",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE027",
+          "name": "Diya Pandey",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS082",
+          "name": "Isha Nair",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME113",
+          "name": "Vivaan Kumar",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT075",
+          "name": "Sai Verma",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC010",
+          "name": "Sneha Nair",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE152",
+          "name": "Diya Shetty",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE094",
+          "name": "Aditya Chatterjee",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS065",
+          "name": "Sneha Reddy",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME138",
+          "name": "Arjun Joshi",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT193",
+          "name": "Isha Nair",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC046",
+          "name": "Saanvi Das",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE157",
+          "name": "Riya Patel",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE187",
+          "name": "Karthik Bhat",
+          "branch": "CE"
+        }
+      ]
+    },
+    {
+      "room": "Room 106",
+      "capacity": 8,
+      "students": [
+        {
+          "roll": "CS133",
+          "name": "Krishna Nair",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME153",
+          "name": "Meera Bhat",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT160",
+          "name": "Priya Chatterjee",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC195",
+          "name": "Ananya Kumar",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE166",
+          "name": "Aditya Pillai",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE185",
+          "name": "Krishna Rao",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS132",
+          "name": "Sai Pandey",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME021",
+          "name": "Aditya Singh",
+          "branch": "ME"
+        }
+      ]
+    },
+    {
+      "room": "Room 107",
+      "capacity": 14,
+      "students": [
+        {
+          "roll": "IT030",
+          "name": "Aadhya Sharma",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC191",
+          "name": "Arjun Nair",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE171",
+          "name": "Meera Reddy",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE149",
+          "name": "Isha Rao",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS077",
+          "name": "Saanvi Gupta",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME068",
+          "name": "Ishaan Rao",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT004",
+          "name": "Sai Reddy",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC119",
+          "name": "Navya Joshi",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE165",
+          "name": "Aditya Reddy",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE146",
+          "name": "Meera Pandey",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS140",
+          "name": "Karthik Sharma",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME099",
+          "name": "Sneha Sharma",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT186",
+          "name": "Saanvi Reddy",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC163",
+          "name": "Ishaan Chatterjee",
+          "branch": "ECE"
+        }
+      ]
+    },
+    {
+      "room": "Room 108",
+      "capacity": 8,
+      "students": [
+        {
+          "roll": "EE167",
+          "name": "Riya Verma",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE174",
+          "name": "Krishna Verma",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS087",
+          "name": "Rohan Bhat",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME053",
+          "name": "Diya Bhat",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT148",
+          "name": "Aadhya Singh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC144",
+          "name": "Navya Pandey",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE147",
+          "name": "Rohan Pandey",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE143",
+          "name": "Priya Mishra",
+          "branch": "CE"
+        }
+      ]
+    },
+    {
+      "room": "Room 109",
+      "capacity": 12,
+      "students": [
+        {
+          "roll": "CS036",
+          "name": "Karthik Ghosh",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME062",
+          "name": "Krishna Iyer",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT114",
+          "name": "Priya Singh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC103",
+          "name": "Rohan Menon",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE072",
+          "name": "Aadhya Reddy",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE196",
+          "name": "Ishaan Gupta",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS031",
+          "name": "Aditya Menon",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME040",
+          "name": "Saanvi Rao",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT041",
+          "name": "Saanvi Pandey",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC044",
+          "name": "Isha Kumar",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE093",
+          "name": "Isha Reddy",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE048",
+          "name": "Aarav Ghosh",
+          "branch": "CE"
+        }
+      ]
+    },
+    {
+      "room": "Room 110",
+      "capacity": 15,
+      "students": [
+        {
+          "roll": "CS188",
+          "name": "Riya Bhat",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME159",
+          "name": "Vivaan Gupta",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT017",
+          "name": "Aditya Kumar",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC059",
+          "name": "Diya Gupta",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE022",
+          "name": "Navya Reddy",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE180",
+          "name": "Arjun Ghosh",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS197",
+          "name": "Isha Chatterjee",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME131",
+          "name": "Aarav Gupta",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT170",
+          "name": "Saanvi Mishra",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC134",
+          "name": "Navya Pillai",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE063",
+          "name": "Diya Chatterjee",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE127",
+          "name": "Sneha Rao",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS154",
+          "name": "Isha Chatterjee",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME066",
+          "name": "Vivaan Sharma",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT130",
+          "name": "Diya Verma",
+          "branch": "IT"
+        }
+      ]
+    },
+    {
+      "room": "Room 111",
+      "capacity": 12,
+      "students": [
+        {
+          "roll": "EC043",
+          "name": "Aarav Joshi",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE095",
+          "name": "Diya Das",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE038",
+          "name": "Meera Sharma",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS060",
+          "name": "Aarav Shetty",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME098",
+          "name": "Krishna Joshi",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT124",
+          "name": "Karthik Singh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC091",
+          "name": "Aditya Joshi",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE118",
+          "name": "Nikhil Menon",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE178",
+          "name": "Nikhil Chatterjee",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS109",
+          "name": "Arjun Rao",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME164",
+          "name": "Saanvi Shetty",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT042",
+          "name": "Saanvi Sharma",
+          "branch": "IT"
+        }
+      ]
+    },
+    {
+      "room": "Room 112",
+      "capacity": 10,
+      "students": [
+        {
+          "roll": "EC189",
+          "name": "Arjun Pandey",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE061",
+          "name": "Krishna Mishra",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE055",
+          "name": "Karthik Sharma",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS026",
+          "name": "Arjun Singh",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME089",
+          "name": "Saanvi Nair",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT162",
+          "name": "Riya Pillai",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC122",
+          "name": "Ishaan Pandey",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE126",
+          "name": "Aditya Kumar",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE023",
+          "name": "Meera Rao",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS151",
+          "name": "Diya Shetty",
+          "branch": "CSE"
+        }
+      ]
+    },
+    {
+      "room": "Room 113",
+      "capacity": 12,
+      "students": [
+        {
+          "roll": "ME016",
+          "name": "Vivaan Pillai",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT117",
+          "name": "Ishaan Iyer",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC111",
+          "name": "Karthik Mishra",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE024",
+          "name": "Sneha Bhat",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE108",
+          "name": "Sneha Chatterjee",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS120",
+          "name": "Nikhil Pillai",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME141",
+          "name": "Karthik Mishra",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT116",
+          "name": "Karthik Singh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC086",
+          "name": "Aarav Reddy",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE194",
+          "name": "Aadhya Patel",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE025",
+          "name": "Aditya Rao",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS020",
+          "name": "Sai Kumar",
+          "branch": "CSE"
+        }
+      ]
+    },
+    {
+      "room": "Room 114",
+      "capacity": 10,
+      "students": [
+        {
+          "roll": "ME035",
+          "name": "Arjun Nair",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT092",
+          "name": "Isha Verma",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC181",
+          "name": "Karthik Reddy",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE139",
+          "name": "Saanvi Das",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CE169",
+          "name": "Aadhya Patel",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS013",
+          "name": "Sai Iyer",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME123",
+          "name": "Karthik Ghosh",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT028",
+          "name": "Navya Patel",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC073",
+          "name": "Krishna Chatterjee",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE019",
+          "name": "Meera Chatterjee",
+          "branch": "EEE"
+        }
+      ]
+    },
+    {
+      "room": "Room 115",
+      "capacity": 12,
+      "students": [
+        {
+          "roll": "CE058",
+          "name": "Riya Patel",
+          "branch": "CE"
+        },
+        {
+          "roll": "CS002",
+          "name": "Riya Gupta",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME008",
+          "name": "Rohan Patel",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT051",
+          "name": "Sneha Reddy",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC011",
+          "name": "Diya Ghosh",
+          "branch": "ECE"
+        },
+        {
+          "roll": "EE199",
+          "name": "Riya Bhat",
+          "branch": "EEE"
+        },
+        {
+          "roll": "CS076",
+          "name": "Aadhya Mishra",
+          "branch": "CSE"
+        },
+        {
+          "roll": "ME102",
+          "name": "Karthik Pandey",
+          "branch": "ME"
+        },
+        {
+          "roll": "IT161",
+          "name": "Krishna Bhat",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC067",
+          "name": "Aadhya Joshi",
+          "branch": "ECE"
+        },
+        {
+          "roll": "CS085",
+          "name": "Priya Gupta",
+          "branch": "CSE"
+        },
+        {
+          "roll": "IT183",
+          "name": "Aadhya Pandey",
+          "branch": "IT"
+        }
+      ]
+    },
+    {
+      "room": "Room 116",
+      "capacity": 15,
+      "students": [
+        {
+          "roll": "EC056",
+          "name": "Rohan Rao",
+          "branch": "ECE"
+        },
+        {
+          "roll": "CS145",
+          "name": "Ishaan Kumar",
+          "branch": "CSE"
+        },
+        {
+          "roll": "IT110",
+          "name": "Navya Ghosh",
+          "branch": "IT"
+        },
+        {
+          "roll": "EC182",
+          "name": "Nikhil Patel",
+          "branch": "ECE"
+        },
+        {
+          "roll": "CS175",
+          "name": "Aadhya Reddy",
+          "branch": "CSE"
+        },
+        {
+          "roll": "IT014",
+          "name": "Saanvi Patel",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT172",
+          "name": "Saanvi Iyer",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT129",
+          "name": "Meera Kumar",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT173",
+          "name": "Sneha Patel",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT137",
+          "name": "Karthik Pandey",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT125",
+          "name": "Aarav Verma",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT192",
+          "name": "Meera Kumar",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT033",
+          "name": "Arjun Menon",
+          "branch": "IT"
+        },
+        {
+          "roll": "IT136",
+          "name": "Vivaan Verma",
+          "branch": "IT"
+        }
+      ]
+    },
+    {
+      "room": "Room 117",
+      "capacity": 8,
+      "students": []
+    },
+    {
+      "room": "Room 118",
+      "capacity": 10,
+      "students": []
+    },
+    {
+      "room": "Room 119",
+      "capacity": 14,
+      "students": []
+    },
+    {
+      "room": "Room 120",
+      "capacity": 8,
+      "students": []
+    }
+  ],
+  "leftoverStudents": [],
+  "invigilation": [
+    {
+      "room": "Room 101",
+      "invigilators": [
+        {
+          "id": "TCH001",
+          "name": "Vivek Reddy",
+          "available": true
+        },
+        {
+          "id": "TCH002",
+          "name": "Suresh Das",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 102",
+      "invigilators": [
+        {
+          "id": "TCH003",
+          "name": "Priya Bhat",
+          "available": true
+        },
+        {
+          "id": "TCH004",
+          "name": "Deepa Rao",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 103",
+      "invigilators": [
+        {
+          "id": "TCH005",
+          "name": "Manish Iyer",
+          "available": true
+        },
+        {
+          "id": "TCH006",
+          "name": "Vikram Mishra",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 104",
+      "invigilators": [
+        {
+          "id": "TCH007",
+          "name": "Priya Patel",
+          "available": true
+        },
+        {
+          "id": "TCH008",
+          "name": "Neha Gupta",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 105",
+      "invigilators": [
+        {
+          "id": "TCH009",
+          "name": "Sanjay Singh",
+          "available": true
+        },
+        {
+          "id": "TCH010",
+          "name": "Neha Pandey",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 106",
+      "invigilators": [
+        {
+          "id": "TCH011",
+          "name": "Manish Iyer",
+          "available": true
+        },
+        {
+          "id": "TCH012",
+          "name": "Arvind Kumar",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 107",
+      "invigilators": [
+        {
+          "id": "TCH013",
+          "name": "Ritu Sharma",
+          "available": true
+        },
+        {
+          "id": "TCH014",
+          "name": "Sanjay Singh",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 108",
+      "invigilators": [
+        {
+          "id": "TCH015",
+          "name": "Vikram Menon",
+          "available": true
+        },
+        {
+          "id": "TCH016",
+          "name": "Geeta Joshi",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 109",
+      "invigilators": [
+        {
+          "id": "TCH017",
+          "name": "Arvind Ghosh",
+          "available": true
+        },
+        {
+          "id": "TCH018",
+          "name": "Manish Das",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 110",
+      "invigilators": [
+        {
+          "id": "TCH019",
+          "name": "Kavita Pillai",
+          "available": true
+        },
+        {
+          "id": "TCH020",
+          "name": "Vikram Sharma",
+          "available": true
+        }
+      ]
+    },
+    {
+      "room": "Room 111",
+      "invigilators": []
+    },
+    {
+      "room": "Room 112",
+      "invigilators": []
+    },
+    {
+      "room": "Room 113",
+      "invigilators": []
+    },
+    {
+      "room": "Room 114",
+      "invigilators": []
+    },
+    {
+      "room": "Room 115",
+      "invigilators": []
+    },
+    {
+      "room": "Room 116",
+      "invigilators": []
+    },
+    {
+      "room": "Room 117",
+      "invigilators": []
+    },
+    {
+      "room": "Room 118",
+      "invigilators": []
+    },
+    {
+      "room": "Room 119",
+      "invigilators": []
+    },
+    {
+      "room": "Room 120",
+      "invigilators": []
+    }
+  ],
+  "remainingTeachers": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "exam-room-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for Examination Room Allocation and Invigilation Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "ics": "^3.8.1",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.15.0",
+    "xlsx": "^0.18.5"
+  }
+}
